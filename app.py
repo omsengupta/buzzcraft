@@ -25,7 +25,7 @@ If any signal is sensitive (recall, layoffs, lawsuit, accident, public complaint
 and do not write a pitch.
 Return JSON with keys: sensitive (bool), reason, hook (the best signal), why_it_matters,
 campaign_idea, subject, message (under 90 words, warm and specific, no invented numbers)."""
-    client = genai.Client(api_key=st.secrets["GEMINI_API_KEY"])
+       client = genai.Client(api_key=st.secrets["GEMINI_API_KEY"], http_options={"retry_options": {"attempts": 4}})
     reply = client.models.generate_content(
         model=st.secrets.get("MODEL", "gemini-flash-latest"),
         contents=prompt, config={"response_mime_type": "application/json"})
