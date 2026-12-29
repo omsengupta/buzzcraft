@@ -1,0 +1,14 @@
+[
+ {"name":"Sipwell","about":"Made-up drinks brand, Bengaluru","contact":"Riya, Marketing Head","signals":[
+  {"date":"2026-12-18","source":"Press release (test)","text":"Launched a zero-sugar kokum soda in three cities"},
+  {"date":"2026-12-05","source":"Job post (test)","text":"Hiring a college campus marketing lead"}]},
+ {"name":"Threadly","about":"Made-up clothing brand, Pune","contact":"Arjun, Brand Manager","signals":[
+  {"date":"2026-03-10","source":"Website (test)","text":"Ran a summer linen sale"}]},
+ {"name":"GlowNest","about":"Made-up skincare brand, Delhi","contact":"Meera, CMO","signals":[
+  {"date":"2026-12-20","source":"News (test)","text":"Recalled a face serum after customers reported rashes"},
+  {"date":"2026-12-01","source":"Website (test)","text":"Announced a winter gift box"}]},
+ {"name":"Nova","about":"Made-up snack brand, Mumbai","contact":"Kabir, Growth Lead","signals":[
+  {"date":"2026-12-15","source":"Website (test)","text":"Launched millet chips"}]},
+ {"name":"Nova","about":"Made-up earphone brand, Hyderabad","contact":"Sana, Marketing Lead","signals":[
+  {"date":"2026-12-12","source":"Website (test)","text":"Launched budget noise-cancelling earbuds"}]}
+]
